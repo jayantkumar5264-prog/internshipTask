@@ -1,0 +1,4 @@
+Hello, this is a sample file.
+This file is created using Java File Handling.
+
+This line is added later to modify the file.

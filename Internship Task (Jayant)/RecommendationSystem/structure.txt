@@ -1,0 +1,7 @@
+RecommendationSystem/
+│
+├── data/
+│   └── ratings.csv
+│
+└── src/
+    └── RecommendationEngine.java
